@@ -1,0 +1,9 @@
+name: emoji-shortcodes
+version: 0.1.0
+description: "Type :skull: in Hermes Desktop and get the emoji, with a suggestion list as you type."
+author: "Nevermore Team I, C, G"
+license: MIT
+requires_hermes: ">=1.0.3"
+capabilities: []
+hooks: []
+middleware: []
